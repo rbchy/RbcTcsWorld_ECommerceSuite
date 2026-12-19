@@ -1,0 +1,8 @@
+{
+  "name": "RbcTcsWorld_ECommerceSuite",
+  "tests": 1492,
+  "result": "1,492 tests · 18 / 18 gates",
+  "passed": 1489,
+  "skipped": 3,
+  "counted_from": "JUnit reports of the latest green CI run on the default branch"
+}
